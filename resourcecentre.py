@@ -34,7 +34,13 @@ def menu():
         if not 0 <= x <= 5:
             print("Invalid choice, please enter again.\n")
     return x
+def print_header(message):
+    print("")
+    print("==============================================")
+    print("Add an item")
+    print("==============================================")
 
+    print_header("Add an item")
 
 def go():
     x = menu()
